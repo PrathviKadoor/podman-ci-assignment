@@ -18,7 +18,7 @@ jobs:
           sudo apt update
           sudo apt install -y podman
 
-      - name: Verify Podman
+      - name: Verify Podman Installation
         run: |
           podman --version
 
@@ -26,6 +26,6 @@ jobs:
         run: |
           podman build -t podman-assignment:v1 .
 
-      - name: Display Images
+      - name: Display Available Images
         run: |
           podman images
